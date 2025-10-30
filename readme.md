@@ -14,8 +14,8 @@ It uncovers trends, demographic risks, and predictive insights to help understan
 - Created consistent data types (e.g., converted numeric fields, normalized text categories)
 - Verified **48K unique death records** after cleaning
 
-![](Images\Screenshot_SS.png)
-![](Images\Screenshot_DD.png)
+![](Images/Screenshot_SS.png)
+![](Images/Screenshot_DD.png)
 
 CHECK SQL QUERIES FROM HERE:(Sql_analysis\analysis.sql)
 
