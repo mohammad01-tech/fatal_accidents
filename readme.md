@@ -217,11 +217,6 @@ Predicting the probability of a fatal crash using:
 This project integrates **EDA**, **statistical validation**, and **predictive analytics** to uncover patterns in 32 years of Australian road accident data.  
 It provides actionable insights for improving **public safety, enforcement strategies, and awareness campaigns**.
 
-> **Final Insight:**  
-> 🚦 _Weekends + High Speed + Young Drivers = Highest Fatal Crash Risk_
-
----
-
 ## 🛠️ Tools & Technologies
 - **Power BI** → Dashboarding & visualization  
 - **Python (pandas, scikit-learn, scipy)** → EDA, Chi-Square Test, Logistic Regression  
